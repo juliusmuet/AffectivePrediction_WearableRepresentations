@@ -1,5 +1,5 @@
 
-# Generalization and Personalization of Machine Learning Across Wearable Sensor Representations for Affect Digital Phenotyping
+# Generalization and Personalization of Machine Learning across Wearable Sensors and Features for Affective Digital Phenotyping
 
 This repository contains the code and experimental configurations for investigating how wearable sensor representations influence the generalization and personalization of machine learning models for affective state prediction.
 
